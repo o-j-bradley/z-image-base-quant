@@ -6,14 +6,14 @@ Fill this in as you set each machine up, and commit changes. Every result in thi
 
 | | Laptop | Desktop |
 |---|---|---|
-| Date recorded | | |
-| OS | | |
-| GPU, VRAM | | |
-| NVIDIA driver / CUDA | | |
-| Python (venv) | | |
-| PyTorch | | |
-| ComfyUI commit | | |
-| ComfyUI-GGUF commit | | |
+| Date recorded | 27/12/2026 | |
+| OS | Windows 11 Home | |
+| GPU, VRAM | NVIDIA GeForce RTX 4060 Laptop, 8.0 GB| |
+| NVIDIA driver / CUDA | 13.3 | |
+| Python (venv) | 3.12.10 | |
+| PyTorch | 2.14.1+cu130 | |
+| ComfyUI commit | 0044fea85e9e7d1bfadddbcae4140d52c21fbdcc | |
+| ComfyUI-GGUF commit | 6ea2651e7df66d7585f6ffee804b20e92fb38b8a | |
 
 How to fill it in (PowerShell, venv active):
 

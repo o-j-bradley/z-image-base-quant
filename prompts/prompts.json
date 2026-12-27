@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "negative_prompt": "blurry, low quality, deformed, extra fingers, watermark",
+  "seeds": [101, 202],
+  "prompts": [
+    {
+      "id": "portrait-fisherman",
+      "category": "portrait",
+      "text": "A photorealistic portrait of an elderly fisherman with a weathered face and white beard, wearing a yellow oilskin jacket, soft overcast light, harbour blurred behind him"
+    },
+    {
+      "id": "sign-english-text",
+      "category": "text",
+      "text": "A hand-painted wooden shop sign reading \"OPEN LATE\" in cream letters on a dark green background, hanging above a brick doorway, evening light"
+    },
+    {
+      "id": "chalkboard-bilingual",
+      "category": "text",
+      "text": "A cafe chalkboard menu with the Chinese characters 清茶 next to the English words \"green tea\", neat white chalk handwriting, small doodle of a teapot"
+    },
+    {
+      "id": "windowsill-spatial",
+      "category": "composition",
+      "text": "Three glass bottles on a sunlit windowsill: a red one on the left, a blue one in the middle and a green one on the right, a tabby cat asleep behind the blue bottle"
+    },
+    {
+      "id": "macro-knitted-wool",
+      "category": "texture",
+      "text": "Extreme macro photograph of chunky knitted wool in deep orange, individual fibres visible, shallow depth of field"
+    },
+    {
+      "id": "misty-valley",
+      "category": "landscape",
+      "text": "A misty mountain valley at dawn, layers of pine forest fading into haze, a small river catching the first light, wide angle"
+    },
+    {
+      "id": "library-interior",
+      "category": "architecture",
+      "text": "A minimalist library interior with tall bookshelves in straight rows, a long oak reading table, large windows, strict one-point perspective"
+    },
+    {
+      "id": "hands-dough",
+      "category": "anatomy",
+      "text": "Close-up of two pairs of hands kneading bread dough on a floury wooden table, warm kitchen light"
+    },
+    {
+      "id": "glass-caustics",
+      "category": "transparency",
+      "text": "A glass of water on a table in strong afternoon sun, bright caustic patterns on the tabletop, a lemon slice on the rim"
+    },
+    {
+      "id": "lighthouse-poster",
+      "category": "illustration",
+      "text": "A flat vector poster of a striped lighthouse on a cliff, stylised waves, limited palette of navy, cream and coral"
+    },
+    {
+      "id": "night-market-rain",
+      "category": "low-light",
+      "text": "A night market in light rain, paper lanterns, reflections on wet paving, steam rising from food stalls, people with umbrellas in the distance"
+    },
+    {
+      "id": "watch-movement",
+      "category": "fine-detail",
+      "text": "Macro photograph of a mechanical watch movement, tiny gears and jewels in brass and steel, sharp focus"
+    }
+  ]
+}

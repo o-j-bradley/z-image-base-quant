@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.ipynb_checkpoints/
+
+# Secrets and editor settings (these can hold tokens)
+.env
+.vscode/
+
+# Model files: large, and hosted elsewhere if shared
+*.safetensors
+*.gguf
+*.ckpt
+*.pt
+*.pth
+models/
+
+# Generated images. Small sample images go in results/ deliberately.
+outputs/
+results/raw/
+
+# ComfyUI lives outside the repo; guard against copying it in
+ComfyUI/
+
+# Local-only development notes
+/standards/
+/agent_docs/
